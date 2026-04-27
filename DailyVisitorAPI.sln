@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DailyVisitorAPI", "DailyVisitorAPI.csproj", "{7B5771D1-4D97-7065-DA69-DA1D794D39EC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7B5771D1-4D97-7065-DA69-DA1D794D39EC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7B5771D1-4D97-7065-DA69-DA1D794D39EC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7B5771D1-4D97-7065-DA69-DA1D794D39EC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7B5771D1-4D97-7065-DA69-DA1D794D39EC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9A12FBE1-5D5F-4AC1-8DD1-CDA66CE401D7}
+	EndGlobalSection
+EndGlobal
